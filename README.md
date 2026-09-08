@@ -2,6 +2,8 @@
 
 A tiny, offline, client-side web app that identifies the vendor (manufacturer) of a device from its MAC address. Paste one or many MAC addresses and instantly see which company registered each address block — no server, no network calls, no tracking.
 
+**→ [Try it live](https://ytmknd.github.io/MACVendorLookup/)** — runs entirely in your browser.
+
 ## Features
 
 - **100% client-side** — all parsing and lookups run in the browser with plain JavaScript. Nothing is ever sent over the network.
@@ -19,7 +21,7 @@ A tiny, offline, client-side web app that identifies the vendor (manufacturer) o
 
 ## Usage
 
-Just open `index.html` in any modern browser (double-click it, or drag it into a browser window). No build step, no install, no server required.
+Use the hosted version at **<https://ytmknd.github.io/MACVendorLookup/>**, or clone the repository and open `index.html` in any modern browser (double-click it, or drag it into a browser window). No build step, no install, no server required — either way, lookups happen locally in your browser.
 
 1. Paste one or more MAC addresses into the text area.
 2. Click **Look up vendor** (or **Look up vendor** button equivalent in your language).
